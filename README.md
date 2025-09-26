@@ -13,6 +13,10 @@ A fully responsive Twitter UI clone built using Tailwind CSS. This project repli
 - HTML
 - Tailwind CSS
 
+## 📸 Screenshots  
+  
+![Homepage Screenshot](./screenshot.png)
+
 ## 📱 Responsive Design
 
 Designed mobile-first and scales up for larger screens using Tailwind’s responsive utilities.
